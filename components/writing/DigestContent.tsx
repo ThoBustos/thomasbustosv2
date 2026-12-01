@@ -147,7 +147,7 @@ function VideoCard({ video, index }: { video: VideoSection; index: number }) {
             {video.key_quotes.map((q, i) => (
               <blockquote key={i} style={{ margin: 0, borderLeft: '2px solid #7C6AC4', paddingLeft: '1rem' }}>
                 <p style={{ fontSize: '0.88rem', lineHeight: 1.6, color: '#000', margin: 0 }}>
-                  "{q}"
+                  &quot;{q}&quot;
                 </p>
               </blockquote>
             ))}
