@@ -96,4 +96,5 @@ export const BOOKS: Book[] = [
   { title: 'Anything You Want: 40 Lessons for a New Kind of Entrepreneur', author: 'Derek Sivers', category: 'Business', status: 'reading', isFavorite: false, year: 2011, cover: '/img/books/anything_you_want.jpg' },
   { title: 'Leading an Inspired Life', author: 'Jim Rohn', category: 'Mind', status: 'reading', isFavorite: false, year: 1997, cover: '/img/books/leading_an_inspired_life.jpg' },
   { title: 'The Tao of Fundraising', author: 'John Kim with Seth Libby', category: 'Business', status: 'reading', isFavorite: false, year: 2026, cover: '/img/books/the_tao_of_fundraising.jpg' },
+  { title: 'The Great Work of Your Life', author: 'Stephen Cope', category: 'Mind', status: 'reading', isFavorite: false, year: 2012, cover: '/img/books/the_great_work_of_your_life.jpg' },
 ]
